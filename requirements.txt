@@ -1,0 +1,10 @@
+streamlit>=1.42
+pymupdf
+langchain-text-splitters
+langchain-core
+langchain-chroma
+chromadb
+langchain-huggingface
+sentence-transformers
+langchain-google-genai
+langchain-ollama
